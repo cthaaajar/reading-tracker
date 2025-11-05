@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Marvel Press",
+    "author": "Spider-Man",
+    "year": "Unknown",
+    "cover": "https://covers.openlibrary.org/b/id/9187007-M.jpg",
+    "read": true,
+    "summary": "My Favorite story yeay",
+    "rating": 2
+  },
+  {
+    "title": "The Wonderful Wizard of Oz",
+    "author": "L. Frank Baum",
+    "year": "Unknown",
+    "cover": "https://covers.openlibrary.org/b/id/552443-M.jpg",
+    "read": true,
+    "summary": "Best for kids",
+    "rating": 5
+  },
+  {
+    "title": "Roy Thomas Stan Lee",
+    "author": "The Avengers Omnibus Volume 2",
+    "year": "Unknown",
+    "cover": "https://covers.openlibrary.org/b/id/10451942-M.jpg",
+    "read": true,
+    "summary": ""
+  },
+  {
+    "title": "Stan Lee, (guión) ; Romita, John, Buscema, John, (dib.)",
+    "author": "El asombroso Spiderman",
+    "year": "Unknown",
+    "cover": "https://covers.openlibrary.org/b/id/12330988-M.jpg",
+    "read": false,
+    "summary": ""
+  },
+  {
+    "title": "Lee & Stan",
+    "author": "Spider-Man",
+    "year": "Unknown",
+    "cover": "https://covers.openlibrary.org/b/id/13768520-M.jpg",
+    "read": false,
+    "summary": ""
+  },
+  {
+    "title": "James B. Hendryx",
+    "author": "Gun-Brand",
+    "year": "9 December 1880",
+    "cover": "https://covers.openlibrary.org/b/id/14885855-M.jpg",
+    "read": false,
+    "summary": ""
+  }
+]

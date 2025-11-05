@@ -1,0 +1,310 @@
+header {
+  background-color: rgb(64, 18, 87);
+  width: 100%;
+  padding: 15px 0;
+  text-align: center;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.title{
+  color: rgb(202, 174, 228);
+  font-size: 200%;
+}
+
+.title_search{
+  color: rgb(64, 18, 87);
+  font-size: 200%;
+  font-family: "Lucida Console", "Courier New", monospace;
+}
+
+body, html {
+  background-color: rgb(198, 178, 161);
+  color: #1e293b;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  line-height: 1.6;
+  text-align: center;
+  font-family: "Garamond", Times, serif;
+  
+}
+
+.section1 {
+  background-image: url("./library.jpg");
+  background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.authorInput{
+  background-color: #a28f73e7;
+  border: 1px solid #d0ac79b7;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 15px auto;
+  width: 30%;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+}
+
+
+/* ===== Input & Buttons ===== */
+input[type="text"] {
+  width: 60%;
+  padding: 10px;
+  border: 2px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-right: 10px;
+  outline: none;
+}
+
+button {
+  background-color: #d9b4e2;
+  color: rgb(182, 0, 248);
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background-color 0.3s ease;
+  font-family: "Lucida Console", monospace;
+}
+
+button:hover {
+  background-color: #64347e;
+}
+
+button:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}
+
+/* ===== Author Result Cards ===== */
+.tracker-card {
+  background-color: #dfd3b6;
+  border: 1px solid #cdba8f;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 15px auto;
+  width: 80%;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+  justify-content: space-between; /* pushes button to bottom */
+  align-items: center;
+}
+
+.author-card:hover, .book-card:hover {
+  transform: scale(1.02);
+}
+
+/* ===== Book Info Text ===== */
+p {
+  margin: 6px 0;
+}
+
+p strong {
+  color: #334155;
+}
+
+/* ===== Book List Layout ===== */
+#bookList, #authorResults {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* ===== Tracker Buttons ===== */
+.tracker-card button {
+  margin-right: 6px;
+  margin-top: 8px;
+  background-color: #8b7757;
+  color: #cdba8f;
+  
+}
+
+.book-card button,.tracker-card button:hover {
+  opacity: 0.9;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 600px) {
+  input[type="text"] {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .book-card {
+    width: 95%;
+  }
+}
+
+.book-cover {
+  width: 120px;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.author-card {
+  display: flex;
+  align-items: center;       /* centers image + details vertically */
+  justify-content: center;   /* centers the whole row horizontally */
+  border: 1px solid rgb(255, 236, 202);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 15px auto;
+  gap: 20px;
+  width: 80%;
+  background-color: rgb(255, 236, 202);
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+  color: #000000;
+  font-family: "Lucida Console", monospace;
+}
+
+.author-card button{
+  background-color: #a28f73e7;
+  color: rgb(255, 236, 202);
+}
+
+.author-info {
+  display: flex;
+  align-items: center;      /* centers vertically */
+  justify-content: center;  /* centers horizontally inside card */
+  gap: 20px;
+  width: 100%;
+  text-align: center;       /* centers text within details */
+}
+
+.book-cover {
+  width: 120px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.author-details {
+  flex: 1;
+  text-align: center;
+}
+
+/* Navbar styling */
+.navbar {
+  width: 100%;
+  background-color: rgb(64, 18, 87);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center; /* center the links */
+}
+
+.navbar ul li {
+  margin: 0;
+}
+
+.navbar ul li a {
+  display: block;
+  padding: 12px 25px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.navbar ul li a:hover {
+  background-color: rgb(123, 26, 171);
+}
+
+/* ===== BOOK CATEGORY SECTION ===== */
+.book-section {
+  margin: 20px 0;
+  padding: 0 20px;
+}
+
+.book-section h2 {
+  margin-bottom: 10px;
+  font-size: 1.5em;
+  color: #333;
+}
+
+.book-row {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding-bottom: 10px;
+  scroll-behavior: smooth;
+}
+
+.tracker-btn {
+  background-color: #e7bcfe;
+  color: rgb(131, 30, 126);
+  border: none;
+  border-radius: 20px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+  width: 100%;
+  margin-top: auto;
+}
+
+.tracker-btn:hover {
+  background-color: #b15ace;
+}
+
+
+.book-card {
+  background-color: rgb(64, 18, 87);
+  border: 1px solid rgb(64, 18, 87);
+  color: #e2e8f0;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 15px auto;
+  width: 80%;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+  justify-content: space-between; /* pushes button to bottom */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.popup-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.popup-box .stars span {
+  font-size: 30px;
+  cursor: pointer;
+  margin: 5px;
+  transition: transform 0.2s;
+}
+
+.popup-box .stars span:hover {
+  transform: scale(1.3);
+}
+
+
+

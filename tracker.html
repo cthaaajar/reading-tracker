@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1  class="title">📚 My Reading Tracker</h1>
+  </header>
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html">🏠 Home</a></li>
+      <li><a href="tracker.html">📖 My Tracker</a></li>
+    </ul>
+  </nav>
+  <div id="bookList"></div>
+  <script src="tracker.js"></script>
+
+  <!-- Custom summary modal -->
+  <div id="summaryModal" style="display:none;
+    position:fixed; top:0; left:0; width:100%; height:100%;
+    background:rgba(0,0,0,0.5); backdrop-filter:blur(3px); z-index:1000;
+    justify-content:center; align-items:center;">
+
+    <div style="background:#fff; padding:20px; border-radius:10px;
+                max-width:400px; width:80%; box-shadow:0 0 10px rgba(0,0,0,0.3);">
+      <h3>Add / Edit Summary</h3>
+      <textarea id="summaryInput" rows="5" style="width:100%;"></textarea>
+      <div style="margin-top:10px; text-align:right;">
+        <button id="saveSummaryBtn">Save</button>
+        <button id="cancelSummaryBtn">Cancel</button>
+      </div>
+    </div>
+  </div>
+  
+
+</body>
+</html>
